@@ -1,0 +1,14 @@
+C:\Users\nadia\Desktop\actividad1c#\PromedioEstudiante\bin\Debug\net10.0\PromedioEstudiante.exe
+C:\Users\nadia\Desktop\actividad1c#\PromedioEstudiante\bin\Debug\net10.0\PromedioEstudiante.deps.json
+C:\Users\nadia\Desktop\actividad1c#\PromedioEstudiante\bin\Debug\net10.0\PromedioEstudiante.runtimeconfig.json
+C:\Users\nadia\Desktop\actividad1c#\PromedioEstudiante\bin\Debug\net10.0\PromedioEstudiante.dll
+C:\Users\nadia\Desktop\actividad1c#\PromedioEstudiante\bin\Debug\net10.0\PromedioEstudiante.pdb
+C:\Users\nadia\Desktop\actividad1c#\PromedioEstudiante\obj\Debug\net10.0\PromedioEstudiante.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nadia\Desktop\actividad1c#\PromedioEstudiante\obj\Debug\net10.0\PromedioEstudiante.AssemblyInfoInputs.cache
+C:\Users\nadia\Desktop\actividad1c#\PromedioEstudiante\obj\Debug\net10.0\PromedioEstudiante.AssemblyInfo.cs
+C:\Users\nadia\Desktop\actividad1c#\PromedioEstudiante\obj\Debug\net10.0\PromedioEstudiante.csproj.CoreCompileInputs.cache
+C:\Users\nadia\Desktop\actividad1c#\PromedioEstudiante\obj\Debug\net10.0\PromedioEstudiante.dll
+C:\Users\nadia\Desktop\actividad1c#\PromedioEstudiante\obj\Debug\net10.0\refint\PromedioEstudiante.dll
+C:\Users\nadia\Desktop\actividad1c#\PromedioEstudiante\obj\Debug\net10.0\PromedioEstudiante.pdb
+C:\Users\nadia\Desktop\actividad1c#\PromedioEstudiante\obj\Debug\net10.0\PromedioEstudiante.genruntimeconfig.cache
+C:\Users\nadia\Desktop\actividad1c#\PromedioEstudiante\obj\Debug\net10.0\ref\PromedioEstudiante.dll
